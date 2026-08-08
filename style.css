@@ -1,0 +1,54 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.IMG{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+
+button {
+    width: 130px;
+    height: 50px;
+    background-color: #F2F2F2;;
+    opacity: 0.5;
+    border: none;
+    border-radius: 6px ;
+    margin: 16px 12px 0 0;
+}
+
+input{
+    border-radius: 16px;
+    border: 1px solid #F2F2F2;
+    width: 400px;
+    height: 40px;
+    padding: 0 8px;
+}
+
+input:focus{
+    outline: none;
+}
+
+.BUTTON{
+    width: 100%;
+     display: flex;
+    justify-content: center;
+}
+
